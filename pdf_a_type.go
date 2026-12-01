@@ -27,6 +27,13 @@ type PdfAType string
 const (
 	PdfATypePDFA1A PdfAType = "PDFA1A"
 	PdfATypePDFA1B PdfAType = "PDFA1B"
+	PdfATypePDFA2A PdfAType = "PDFA2A"
+	PdfATypePDFA2B PdfAType = "PDFA2B"
+	PdfATypePDFA2U PdfAType = "PDFA2U"
 	PdfATypePDFA3A PdfAType = "PDFA3A"
 	PdfATypePDFA3B PdfAType = "PDFA3B"
+	PdfATypePDFA3U PdfAType = "PDFA3U"
+	PdfATypePDFA4 PdfAType = "PDFA4"
+	PdfATypePDFA4E PdfAType = "PDFA4E"
+	PdfATypePDFA4F PdfAType = "PDFA4F"
 )
