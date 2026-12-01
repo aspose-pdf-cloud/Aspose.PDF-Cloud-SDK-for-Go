@@ -53,6 +53,8 @@ type Cell struct {
 	Width float64 `json:"Width,omitempty"`
 	// Gets or sets Html fragment.
 	HtmlFragment string `json:"HtmlFragment,omitempty"`
+	// Gets or sets MD format fragment.
+	MDFragment string `json:"MDFragment,omitempty"`
 	// Gets or sets ImageFragment list.
 	Images []ImageFragment `json:"Images,omitempty"`
 }
