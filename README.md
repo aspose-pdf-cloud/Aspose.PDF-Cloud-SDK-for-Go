@@ -9,9 +9,13 @@ These SDKs are now fully supported. If you have any questions, see any bugs or h
 
 Extract Text & Images of a PDF document online https://products.aspose.app/pdf/parser.
 
-## Enhancements in Version 26.10
+## Enhancements in Version 26.11
+- Add new PDFA formats to api
+- Add md format to table cell
 - A new version of Aspose.PDF Cloud was prepared using the latest version of Aspose.PDF for .NET.
 
+## Bugs fixed in Version 26.11
+- MHT to PDF conversion fails with “An item with the same key has already been added. Key: font-size”
 
 ## Installation
 ```
